@@ -1,47 +1,53 @@
-# The Ouroboros Framework (Computational Scripts)
+# A Matrioska de Ouroboros (Ouroboros Core Engine)
 
-**Author:** Bruno Luçardo Olivaes
-**Status:** Alpha / Proof of Concept
-**Related Academic Preprint:** [Zenodo DOI Link Here]
+**Um ecossistema computacional open-source provando a Teoria Unificada Módulo-9.**
 
-## Overview
-This repository contains the foundational Python algorithms designed to mathematically test the "Ouroboros Isomorphism" theses proposed by Bruno Luçardo Olivaes. The scripts bridge the gap between abstract quantum topological theories (such as Emergent Gravity and Modulo-9 Vacuum Geometries) and empirical data processing (Genomic Hashing and Acoustic Data Sonification).
+A "Matrioska de Ouroboros" substitui a fenomenologia teórica por matrizes computacionais executáveis. Nós postulamos que o fluxo de energia universal (da hidrodinâmica ao vácuo quântico e à biologia molecular) é regido por uma restrição topológica triádica contínua, onde as redes caóticas $\{1,4,7\}$ e $\{2,5,8\}$ são forçadas a colapsar e sincronizar através do gargalo geométrico $\{3,6,9\}$.
 
-## Core Scripts
+Este repositório contém a suíte de provas matemáticas (in-silico) da Teoria Ouroboros.
 
-### 1. `Ouroboros_Prime_Acoustics.py`
-A data sonification and geometric mapping tool. 
-- **Purpose:** To visually and mathematically prove **Thesis 1** of the Ouroboros Paper. It maps prime number exclusion zones onto a polar coordinate system (Modulo-9 and Modulo-24).
-- **Theory:** The script demonstrates how the exclusion of primes generates geometric standing waves (vortices) in a base-9 arithmetic model. This acoustic/geometric blueprint is theorized to be the template for vacuum stability and emergent gravity.
-- **Dependencies:** `matplotlib`, `numpy`
-- **Output:** Generates high-resolution topological maps of prime distribution (`prime_mandala.png`).
+---
 
-### 2. `Ouroboros_DNA_Scanner.py`
-A comparative genomics analysis tool.
-- **Purpose:** To test **Thesis 2** (The Biological-Cosmological Isomorphism) by treating biological DNA not as chemistry, but as algorithmic code in Base-4.
-- **Theory:** The script extracts live data from the NCBI GenBank and applies quaternary hashing. It searches for mathematical resonances (Prime Density, Fibonacci sequences) within the A-C-T-G framework to calculate the "Algorithmic Genomic Complexity" and thermodynamic decay of the sample.
-- **Usage:** Connects to public NCBI E-utilities (no API key required).
+## 🧪 Suíte de Provas Computacionais
 
-### 3. The Chaos Engine Model (Theoretical Framework)
-While not a standalone script, the mathematical constants derived from the scripts above aim to computationally validate **Thesis 3** of the Ouroboros Paper: biological life operates as an optimized entropy-generating turbine (destroying the concept of Negentropy as a static shield).
+### 1. CFD Navier-Stokes: A Aerodinâmica de Arrasto Zero
+* **Script:** `ouroboros_cfd_lbm.py`
+* **Método:** Lattice Boltzmann Method (D2Q9)
+* **Descrição:** Simula a dinâmica de fluidos sobre a topologia Ouroboros Módulo-9 versus uma parede lisa tradicional. O algoritmo prova a supressão do arrasto térmico/caótico pela captura do vórtice nas âncoras triádicas, forçando um escoamento laminar perfeito.
 
-## Installation
+### 2. O Teste Cego Cristalográfico (Biologia Molecular)
+* **Script:** `microtubule_pdb_scanner.py`
+* **Método:** Extração do Protein Data Bank (PDB) & Teoria de Redes (Community Detection)
+* **Descrição:** Analisa de forma isenta as distâncias atômicas de um microtúbulo cerebral humano (Tubulina). Prova que a rede proteica depende inteiramente de ~5% de "Nós Âncoras" (Betweenness Centrality) para não sofrer descoerência e desfragmentação. A geometria Ouroboros emerge organicamente da química.
+
+### 3. Sincronização Explosiva e o Modelo Orch-OR
+* **Script:** `microtubule_kuramoto_test.py`
+* **Método:** Dinâmica de Kuramoto
+* **Descrição:** Prova a imunidade térmica do cérebro. Resolve o Limite de Tegmark para a teoria Orch-OR (Penrose/Hameroff) demonstrando que a topologia Módulo-9 converte o banho térmico de $310\text{ K}$ em tensão topológica, engatilhando um travamento de fase maciço (Explosive Synchronization).
+
+### 4. Simetria CPT e Antimatéria
+* **Teorema:** A Ilusão Estroboscópica (Aliasing).
+* **Descrição:** Demonstração lógica de que o Eixo T (Tempo) da Simetria CPT é refratado quando elétrons quebram o limite máximo de atualização da malha Módulo-9, forçando um decaimento vetorial invertido (O Pósitron viajando para o passado).
+
+---
+
+## 🚀 Como Executar Localmente
+Para testar as equações em sua máquina e validar as refutações da Ouroboros:
 
 ```bash
-pip install numpy matplotlib
+git clone https://github.com/[seu-usuario]/ouroboros-core.git
+cd ouroboros-core/10_Pesquisa_Aplicada_DeepTech
+pip install numpy scipy matplotlib networkx urllib3
+
+# 1. Provar a orquestração do cérebro (Orch-OR)
+python microtubule_kuramoto_test.py
+
+# 2. Rodar a extração biológica da Tubulina
+python microtubule_pdb_scanner.py
+
+# 3. Rodar o Túnel de Vento Aerodinâmico
+python ouroboros_cfd_lbm.py
 ```
 
-## Running the Tests
-
-To visualize the Modulo-9 Vacuum Geometry:
-```bash
-python Ouroboros_Prime_Acoustics.py
-```
-
-To scan genomic thermodynamic decay:
-```bash
-python Ouroboros_DNA_Scanner.py
-```
-
-## License and Attribution
-All novel theoretical concepts (Modulo-9 Vacuum Topology, Base-4 DNA Hashing, Chaos Engine Biological Isomorphism) are the intellectual property of Bruno Luçardo Olivaes. See the associated Zenodo preprint for formal academic attribution and citations of related foundational science (Verlinde, Maldacena, Prigogine).
+## 📜 Licença e Citações
+Todos os códigos são providos com licença **Open Source (MIT)**. Os papers e teses acadêmicas vinculados estão depositados no [Zenodo (DOI)] sob a autoria de Bruno Luçardo Olivaes.
