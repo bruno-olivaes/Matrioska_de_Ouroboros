@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUROBOROS - Motor de Hacking da DMN</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="bg-overlay"></div>
+
+    <main class="glass-panel main-container">
+        <header>
+            <h1 class="glitch-text" data-text="O U R O B O R O S">O U R O B O R O S</h1>
+            <p class="subtitle">ORÁCULO TERMODINÂMICO & HACK DA DMN</p>
+        </header>
+
+        <section class="oracle-input">
+            <div class="mode-selector" style="display:flex; justify-content:center; gap:10px; margin-bottom:20px;">
+                <button class="cyber-btn-small active" id="mode-iching" onclick="setMode('iching')">I CHING (DMN)</button>
+                <button class="cyber-btn-small" id="mode-tarot" onclick="setMode('tarot')">TAROT QUÂNTICO</button>
+                <button class="cyber-btn-small" id="mode-music" onclick="setMode('music')">SHUFFLEMANCIA</button>
+            </div>
+            
+            <p class="instruction" id="intentLabel">Injete sua Intenção no Bulk:</p>
+            <textarea id="intentInput" placeholder="Ex: Devo arriscar capital neste novo projeto? Como está a ressonância da minha equipe?"></textarea>
+            
+            <div id="chaosContainer" class="hidden" style="text-align:center; margin: 15px 0;">
+                <p class="instruction" style="color:var(--neon-accent); font-weight:bold; font-size:0.8rem; margin-bottom: 5px;">Mova o mouse agressivamente na tela para gerar Ruído Orgânico (Semente)</p>
+                <div id="chaosBar" style="width:100%; height:10px; background:#111; border-radius:5px; overflow:hidden; border: 1px solid #333;">
+                    <div id="chaosFill" style="width:0%; height:100%; background:var(--neon-accent); transition: width 0.1s;"></div>
+                </div>
+            </div>
+
+            <button id="btnCast" class="cyber-btn">INJETAR SINAL NA MATRIOSKA</button>
+        </section>
+
+        <section id="oracleResult" class="result-section hidden">
+            <div class="card diagnostic-card">
+                <h2>DIAGNÓSTICO TÉRMICO DA SITUAÇÃO</h2>
+                <div class="hex-name" id="hexName">---</div>
+                
+                <div class="entropy-stats" style="margin: 15px 0; padding: 10px; border: 1px solid var(--glass-border); border-radius: 6px; background: rgba(0,0,0,0.4); font-family: 'JetBrains Mono', monospace; font-size: 0.85rem;">
+                    <div style="display:flex; justify-content:space-between; margin-bottom:8px;"><span>Linhas em Colapso:</span><strong id="colapsoLines" style="color:var(--neon-accent);">--/6</strong></div>
+                    <div style="display:flex; justify-content:space-between;"><span>Entropia de Shannon:</span><strong id="shannonEntropy" style="color:var(--neon-buy);">-- Bits</strong></div>
+                </div>
+
+                <div class="status-box" id="moStatus">
+                    ---
+                </div>
+            </div>
+
+            <div class="card sigil-card" id="sigilWrapper">
+                <h2>CÓDIGO DE ENGENHARIA REVERSA (SIGILO)</h2>
+                <p>O Firewall da sua DMN não entende palavras lógicas. A intenção foi comprimida para código de máquina:</p>
+                <div class="sigil-display" id="sigilOutput">---</div>
+                <canvas id="sigilCanvas" width="250" height="250" style="display:block; margin:15px auto;"></canvas>
+                <div class="instruction-box">
+                    <strong>COMO EXECUTAR O MALWARE BIOLÓGICO:</strong><br><br>
+                    O seu Ego não entende esse símbolo, e esse é exatamente o objetivo. Copie este desenho geométrico exato em um papel ou deixe-o no canto da sua tela. <strong>Não tente interpretá-lo logicamente.</strong> Deixe apenas a sua <em>visão periférica</em> absorvê-lo repetidas vezes. O Sigilo contornará a DMN e será injetado direto no núcleo da sua Matrioska.
+                </div>
+            </div>
+            
+            <!-- Player Glitch (Shufflemancia) Oculto por padrão -->
+            <div class="card music-card hidden" id="musicWrapper">
+                <h2>BIBLIOMANCIA (FREQUÊNCIA SONORA)</h2>
+                <div class="music-player-container">
+                    <div class="scanlines"></div>
+                    <div class="music-player">
+                        <div class="equalizer">
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                        </div>
+                        <div class="track-info">
+                            <strong id="musicTitle" class="glitch-text-small">TRACK NAME</strong><br>
+                            <span id="musicArtist" style="color:#888; font-family: 'JetBrains Mono', monospace; font-size:0.9rem;">ARTIST</span>
+                        </div>
+                        <div class="lyric-block" id="musicLyric">
+                            "Lyrics go here..."
+                        </div>
+                        <div class="instruction-box mt-20">
+                            <strong>DIRETRIZ DA SHUFFLEMANCIA:</strong> A música acima foi pescada do ruído quântico. A letra dela é a resposta exata para sua pergunta. Escute-a repetidas vezes para injetar essa frequência no seu Bulk.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NOVO: Chatbot de Dúvidas da Matrioska -->
+            <div class="card chat-card mt-20">
+                <h2>DIÁLOGO COM A DMN (CONSULTA)</h2>
+                <p style="font-size: 0.8rem; color: #777; margin-bottom: 10px;">A leitura foi gerada. Faça perguntas para o Motor sobre como aplicar esta previsão no seu mundo real.</p>
+                <div class="chat-window" id="chatWindow">
+                    <div class="chat-message system">
+                        <strong>Logos:</strong> O sinal foi lido. O que o Macaco de Nível 9 deseja saber sobre a resolução?
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chatInput" placeholder="Pergunte algo sobre a leitura...">
+                    <button id="btnChatSend" class="cyber-btn-small">ENVIAR</button>
+                </div>
+            </div>
+            
+        </section>
+        
+        <div style="text-align: center; margin-top: 30px;">
+            <button id="btnOpenLibrary" class="cyber-btn-small" style="background:#222; border-color:#555;">ACESSAR BIBLIOTECA DO BULK (Tabelas)</button>
+        </div>
+    </main>
+
+    <!-- Modal da Biblioteca -->
+    <div id="libraryModal" class="modal hidden">
+        <div class="modal-content glass-panel">
+            <span class="close-modal" id="btnCloseLibrary">&times;</span>
+            <h2>BIBLIOTECA DO BULK</h2>
+            <p style="color:#aaa; font-size:0.9rem;">Catálogo de Significados e Frequências do Oráculo da Matrioska.</p>
+            
+            <div class="tabs-nav" style="margin-top:20px;">
+                <button class="tab-btn active" onclick="showLibTab('lib-iching')">I CHING</button>
+                <button class="tab-btn" onclick="showLibTab('lib-tarot')">TAROT</button>
+                <button class="tab-btn" onclick="showLibTab('lib-shufflemancia')">MÚSICAS</button>
+            </div>
+            
+            <div class="lib-content" id="lib-iching" style="display:block; margin-top:15px; max-height:400px; overflow-y:auto; padding-right:10px;">
+                <h3 style="color:var(--neon-buy);">Status Térmicos (Entropia)</h3>
+                <ul style="font-size:0.85rem; color:#ccc;">
+                    <li><strong>0 Linhas: Wuji (Congelamento)</strong> - Ego travado. Nenhuma mudança à vista. Exige atrito artificial.</li>
+                    <li><strong>1-2 Linhas: Flutuação Leve</strong> - Correção segura de rota. Não altera a essência da membrana.</li>
+                    <li><strong>3-4 Linhas: Isquemia</strong> - Radiação forte, vazamento de energia. O momento de agir é agora antes de perder tudo.</li>
+                    <li><strong>5-6 Linhas: Singularidade</strong> - Inversão completa (Morte do Ego). A vida mudará radicalmente querendo ou não.</li>
+                </ul>
+                <h3 style="color:var(--neon-buy); margin-top:15px;">Os 6 Hexagramas Bases</h3>
+                <ul style="font-size:0.85rem; color:#ccc;">
+                    <li><strong>1. O Criativo (Kether):</strong> Ação pura. Fricção zero. Mova-se sem pensar.</li>
+                    <li><strong>2. O Receptivo (Nível 9):</strong> Imobilidade. Não lute contra a maré negra, deixe a gravidade te engolir e cuspir.</li>
+                    <li><strong>3. O Conflito (Turbulência):</strong> Cisalhamento grave. Aborte a missão ou o relacionamento antes de explodir o caixa.</li>
+                    <li><strong>4. O Retorno (Ouroboros):</strong> Colheita do Karma. A sua energia gasta lá atrás fará efeito hoje.</li>
+                    <li><strong>5. A Mordida (Quebra de Firewall):</strong> Ilusão severa da DMN. Saia da rotina brutalmente para enxergar.</li>
+                    <li><strong>6. O Abismo (A Água):</strong> Queda livre. Aceite o pânico. O pico de adrenalina salvará você do obstáculo.</li>
+                </ul>
+            </div>
+            
+            <div class="lib-content" id="lib-tarot" style="display:none; margin-top:15px; max-height:400px; overflow-y:auto; padding-right:10px;">
+                <p style="font-size:0.85rem; color:#ccc;">(O Catálogo de 22 Arcanos será injetado dinamicamente via JS na tela do sistema).</p>
+                <div id="tarotTableContainer"></div>
+            </div>
+
+            <div class="lib-content" id="lib-shufflemancia" style="display:none; margin-top:15px; max-height:400px; overflow-y:auto; padding-right:10px;">
+                <p style="font-size:0.85rem; color:#ccc;">(Catálogo de Frequências Musicais - Injetado dinamicamente).</p>
+                <div id="musicTableContainer"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Glitch Crítico Overlay -->
+    <div id="glitchOverlay" class="hidden" style="position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(255,0,0,0.8); z-index:9999; display:flex; align-items:center; justify-content:center; flex-direction:column; pointer-events:none;">
+        <h1 style="color:#fff; font-size:4rem; text-shadow: 2px 2px 0px #000; animation: glitch 0.2s infinite;">COLAPSO DE PROBABILIDADE DETECTADO</h1>
+        <p style="color:#fff; font-size:1.5rem; background:#000; padding:10px;">Sincronicidade Aguda. O Universo paralisou para você.</p>
+    </div>
+
+    <script src="engine.js"></script>
+</body>
+</html>

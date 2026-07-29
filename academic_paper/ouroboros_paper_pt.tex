@@ -1,0 +1,81 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+
+\title{\textbf{Perturbações Acústicas na Geometria do Bulk e suas Implicações para a Energia Escura Dinâmica nas Pesquisas do DESI/Euclid}}
+\author{B. L. Olivaes \\
+\textit{Pesquisador Independente} \\
+}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Observações recentes do Dark Energy Spectroscopic Instrument (DESI) sugerem um desvio do modelo cosmológico padrão $\Lambda$CDM, indicando uma equação de estado de energia escura dinâmica ($w(a) \neq -1$). Propomos que essa anomalia não é um campo de quintessência arbitrário, mas sim uma perturbação métrica do vácuo decorrente de um Bulk hiperdimensional atuando como um oscilador harmônico forçado. Utilizando as equações de campo efetivas de Shiromizu-Maeda-Sasaki (SMS), modelamos o termo de radiação escura $\mathcal{U}$ como uma onda acústica estacionária (um Fônon do Bulk) que cruza nossa Brana 4D. Isso resulta em uma equação de estado efetiva senoidal $w(a) = -1 + A_{bulk} \sin(\frac{2\pi}{\lambda_{bulk}} \ln(a) + \phi)$, que se ajusta aos dados do DESI 2024 (Ano 1) com um $R^2 \approx 0.97$. Delineamos previsões testáveis para as varreduras de Lenteamento Gravitacional Fraco do Telescópio Espacial Euclid. Além disso, propomos um protocolo de laboratório escalável utilizando nanodiamantes com centros NV (Nitrogen-Vacancy) e sequências de desacoplamento dinâmico XY8 para detectar a decoerência gravitacional (Diósi-Penrose) em redes biomoleculares, oferecendo uma assinatura microscópica da ressonância geométrica subjacente.
+\end{abstract}
+
+\section{Introdução}
+O modelo $\Lambda$CDM tem sido a pedra angular da cosmologia moderna, assumindo uma constante cosmológica estática ($\Lambda$) onde a equação de estado da energia escura é estritamente $w = -1$. No entanto, o primeiro ano de dados liberados pelo Dark Energy Spectroscopic Instrument (DESI) em 2024 introduziu uma tensão significativa \cite{desi2024}. Ao analisar as Oscilações Acústicas de Bárions (BAO) e combiná-las com dados da Radiação Cósmica de Fundo (CMB) e supernovas, a colaboração DESI relatou uma preferência por uma energia escura dinâmica, modelada através da parametrização de Chevallier-Polarski-Linder (CPL): $w(a) = w_0 + (1-a)w_a$, favorecendo $w_0 > -1$ e $w_a < 0$.
+
+Embora a parametrização CPL seja matematicamente conveniente, falta-lhe um mecanismo físico fundamental. Neste artigo, argumentamos que a aproximação linear CPL é um artefato observacional — uma linha tangente de uma perturbação senoidal muito maior, de frequência ultrabaixa, na própria métrica do vácuo. Nós derivamos essa oscilação da Cosmologia de Branas e apresentamos uma estrutura unificada que escala das dinâmicas galácticas macroscópicas até os limites da decoerência quântica.
+
+\section{Estrutura Teórica}
+Operamos dentro do escopo de um cenário de mundo-brana do tipo Randall-Sundrum (RS) Tipo II, onde nosso universo observável é uma hiper-superfície de 4 dimensões (Brana) embutida em um espaço Anti-de Sitter (AdS) de 5 dimensões (o Bulk).
+
+As equações gravitacionais efetivas na Brana foram derivadas por Shiromizu, Maeda e Sasaki (SMS) \cite{sms2000}. A equação de campo de Einstein modificada na brana é dada por:
+\begin{equation}
+G_{\mu\nu} = - \Lambda_4 g_{\mu\nu} + 8\pi G_4 T_{\mu\nu} + \kappa_5^4 \pi_{\mu\nu} - E_{\mu\nu}
+\end{equation}
+onde $E_{\mu\nu}$ é a projeção do tensor de Weyl 5D na brana 4D. Este termo atua como "radiação escura" não-local ($\mathcal{U}$).
+
+Tradicionalmente, assume-se que $\mathcal{U}$ decai rapidamente como $a^{-4}$ em um universo em expansão. No entanto, propomos que o Bulk não é um vácuo passivo, mas uma cavidade acústica ativa e topologicamente fechada. Se o Bulk sustenta uma onda estacionária (uma ressonância geométrica ou "Fônon"), a brana intercepta continuamente este gradiente acústico. A projeção $E_{\mu\nu}$ funciona, assim, como um oscilador harmônico forçado, injetando uma perturbação métrica periódica na taxa de expansão da brana.
+
+Isso nos permite escrever o parâmetro efetivo da energia escura como:
+\begin{equation}
+w_{IRBB (Interação Ressonante Bulk-Brana)}(a) = -1 + A_{bulk} \sin\left(\frac{2\pi}{\lambda_{bulk}} \ln(a) + \phi\right)
+\end{equation}
+onde $A_{bulk}$ é a amplitude da perturbação acústica extradimensional, e $\lambda_{bulk}$ é o seu comprimento de onda em relação ao logaritmo do fator de escala.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.45\textwidth]{desi_IRBB_test.png}
+\caption{Ajuste cego de Mínimos Quadrados do Modelo Senoidal de IRBB (Interação Ressonante Bulk-Brana) contra os dados da parametrização CPL do DESI 2024 ($w_0 = -0.827, w_a = -0.75$). O algoritmo gera um $R^2 = 0.9735$ com $A_{bulk} \approx 0.47$.}
+\label{fig:desi}
+\end{figure}
+
+\section{Previsões Cosmológicas}
+O Telescópio Espacial Euclid está atualmente mapeando o universo escuro via Lenteamento Gravitacional Fraco e BAO \cite{euclid}. Se o modelo CPL estiver correto, o parâmetro $w(a)$ continuará como uma linha reta indefinidamente. 
+No entanto, o modelo acústico de IRBB (Interação Ressonante Bulk-Brana) faz uma previsão rígida e falseável: **A taxa de expansão deve exibir uma curvatura senoidal em altos redshifts.**
+
+Quando o Euclid mapear a teia cósmica nas "Idades das Trevas" (universo primordial), o parâmetro de energia escura medido se desviará da linearidade CPL e traçará a curva descendente da crista da onda senoidal. Observar essa exata curvatura confirmará que a energia escura dinâmica não é um campo escalar (Quintessência), mas uma perturbação harmônica da métrica do Bulk.
+
+\section{Decoerência Quântica Biológica}
+Se a gravidade é uma propriedade holográfica emergente do Bulk, a coerência quântica macroscópica na Brana deve ser limitada pela instabilidade gravitacional, conforme proposto pelo modelo de Redução Objetiva de Diósi-Penrose (DP) \cite{penrose1996}.
+
+Propomos uma contraparte microscópica para as observações do Euclid. Em vez de medir a perda de massa macroscópica (o que viola a conservação de energia em 4D), nós medimos o limite de **decoerência gravitacional** de montagens biomoleculares.
+
+\subsection{Proposta Experimental}
+Propomos a utilização de nanodiamantes com centros NV (Nitrogen-Vacancy) como termômetros/magnetômetros quânticos ultra-sensíveis. Os nanodiamantes são incorporados dentro de redes de tubulina isoladas em uma câmara de vácuo criogênica.
+Para desacoplar o sistema do ruído ambiental padrão (magnético e térmico), empregamos uma sequência de pulsos de micro-ondas de desacoplamento dinâmico XY8.
+
+Quando a rede de tubulina é estimulada através de frequências ressonantes localizadas (lacuna THz) para atingir uma condensação transiente de Fröhlich, ela se aproxima do limite gravitacional de DP ($E_G$). No exato momento da Redução Objetiva, o colapso da função de onda requer uma redefinição de entropia via métrica. O centro NV não medirá uma perda de massa, mas sim um desvio anômalo e espontâneo no seu tempo de relaxação de spin ($T_1$) e tempo de coerência ($T_2$), independente da dissipação térmica clássica. Essa assinatura de decoerência transiente atua como a impressão digital do colapso geométrico governado pela estrutura do Bulk.
+
+\section{Conclusão}
+A tensão nos dados do DESI de 2024 fornece a primeira pista empírica de que a fábrica do universo sofre oscilações ressonantes. Ao acoplar as equações da brana de SMS às anomalias observáveis na energia escura, e ao fornecer um teste laboratorial localizado com centros NV para a decoerência gravitacional, esta estrutura preenche a lacuna entre a cosmologia e a mecânica quântica por meios puramente geométricos.
+
+\begin{thebibliography}{99}
+\bibitem{desi2024} Colaboração DESI. \textit{DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations}. arXiv:2404.03002 (2024).
+\bibitem{sms2000} Shiromizu, T., Maeda, K., \& Sasaki, M. \textit{The Einstein equations on the 3-brane world}. Physical Review D, 62(2) (2000).
+\bibitem{euclid} Laureijs, R., et al. \textit{Euclid Definition Study Report}. arXiv:1110.3193 (2011).
+\bibitem{penrose1996} Penrose, R. \textit{On Gravity's role in Quantum State Reduction}. General Relativity and Gravitation, 28, 581-600 (1996).
+\end{thebibliography}
+
+\end{document}

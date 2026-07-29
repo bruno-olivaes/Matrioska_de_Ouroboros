@@ -1,0 +1,220 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+\usepackage[numbers]{natbib}
+\usepackage{booktabs}
+\usepackage{float}
+
+\title{\textbf{Radia\c{c}\~ao Escura de Weyl como Origem da Energia Escura Din\^amica: \\
+Uma Previs\~ao Testável a Partir da Cosmologia de Branas \\
+e os Dados do DESI DR1 (2024)}}
+\author{B. L. Olivaes \\
+\textit{Pesquisador Independente}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Os resultados recentes da colabora\c{c}\~ao DESI (Data Release 1, 2024) sugerem que a equa\c{c}\~ao de estado da energia escura pode n\~ao ser constante, desafiando o modelo $\Lambda$CDM padr\~ao. Neste trabalho, demonstramos que a parametriza\c{c}\~ao CPL $w(a) = w_0 + w_a(1-a)$ observada pelo DESI emerge naturalmente das equa\c{c}\~oes de Shiromizu-Maeda-Sasaki (SMS) no cen\'ario de Cosmologia de Branas tipo Randall-Sundrum II. O termo de radia\c{c}\~ao escura projetado do tensor de Weyl 5D ($\mathcal{E}_{\mu\nu}$) decai como $\mathcal{C}/a^4$ e gera uma contribui\c{c}\~ao efetiva \`a densidade de energia que imita uma energia escura din\^amica sem a necessidade de campos escalares \textit{ad hoc} (quint\-ess\^encia). Derivamos os valores efetivos $w_0^{\text{eff}}$ e $w_a^{\text{eff}}$ em fun\c{c}\~ao da constante de radia\c{c}\~ao escura $\mathcal{C}$ e da tens\~ao da brana $\lambda$, e comparamos com os v\'inculos observacionais do DESI BAO combinados com CMB (Planck 2018) e supernova (Union3/DESY5). Apresentamos uma previs\~ao falsific\'avel para o telesc\'opio espacial Euclid (2025--2027).
+\end{abstract}
+
+\section{Introdu\c{c}\~ao}
+
+A descoberta da expans\~ao acelerada do Universo \citep{Riess1998,Perlmutter1999} estabeleceu a exist\^encia de uma componente de energia com press\~ao negativa, denominada energia escura, respons\'avel por aproximadamente 68\% do conte\'udo energ\'etico total. O modelo padr\~ao $\Lambda$CDM atribui essa acelera\c{c}\~ao a uma constante cosmol\'ogica $\Lambda$ com equa\c{c}\~ao de estado fixa $w = -1$.
+
+Em abril de 2024, a colabora\c{c}\~ao DESI publicou seus primeiros resultados de oscila\c{c}\~oes ac\'usticas bari\^onicas (BAO) utilizando mais de 6 milh\~oes de gal\'axias e quasares \citep{DESI2024}. A an\'alise combinada DESI BAO + CMB (Planck 2018) + supernova (Union3 e DESY5) revelou uma prefer\^encia moderada ($\sim 2.5\sigma$ a $3.9\sigma$, dependendo do conjunto de dados de supernova) por uma energia escura din\^amica, parametrizada como:
+\begin{equation}
+w(a) = w_0 + w_a(1-a),
+\label{eq:CPL}
+\end{equation}
+com $w_0 > -1$ e $w_a < 0$ \citep{Chevallier2001,Linder2003}. Isso implica que a energia escura era mais intensa no passado e est\'a enfraquecendo --- um comportamento incompat\'ivel com uma constante cosmol\'ogica pura.
+
+V\'arios modelos foram propostos para explicar essa anomalia, incluindo campos de quint\-ess\^encia \citep{Zlatev1999}, energia escura fantasma \citep{Caldwell2002} e modifica\c{c}\~oes da gravidade \citep{Clifton2012}. Neste trabalho, propomos uma explica\c{c}\~ao alternativa baseada em um ingrediente j\'a presente na f\'isica te\'orica de altas energias: a \textbf{radia\c{c}\~ao escura de Weyl} no cen\'ario de Cosmologia de Branas tipo Randall-Sundrum II \citep{Randall1999b}.
+
+\section{Equa\c{c}\~oes de Campo na Brana: O Formalismo SMS}
+
+No cen\'ario RS-II, nosso universo 4D \'e uma 3-brana com tens\~ao $\lambda$ embebida em um \textit{bulk} 5D Anti-de Sitter ($\text{AdS}_5$). As equa\c{c}\~oes de Einstein projetadas na brana foram derivadas por Shiromizu, Maeda e Sasaki \citep{Shiromizu2000}:
+\begin{equation}
+G_{\mu\nu} = -\Lambda_4 g_{\mu\nu} + 8\pi G_4 T_{\mu\nu} + \kappa_5^4 \Pi_{\mu\nu} - \mathcal{E}_{\mu\nu},
+\label{eq:SMS}
+\end{equation}
+onde:
+\begin{itemize}
+    \item $\Lambda_4 = \frac{1}{2}\kappa_5^2\left(\Lambda_5 + \frac{1}{6}\kappa_5^2\lambda^2\right)$ \'e a constante cosmol\'ogica efetiva 4D;
+    \item $G_4 = \kappa_5^4\lambda / 48\pi$ \'e a constante gravitacional de Newton efetiva;
+    \item $\Pi_{\mu\nu}$ \'e o tensor quadr\'atico na mat\'eria (corre\c{c}\~ao de alta energia):
+    \begin{equation}
+    \Pi_{\mu\nu} = -\frac{1}{4}T_{\mu\alpha}T^{\alpha}{}_{\nu} + \frac{1}{12}T T_{\mu\nu} + \frac{1}{8}g_{\mu\nu}T_{\alpha\beta}T^{\alpha\beta} - \frac{1}{24}g_{\mu\nu}T^2;
+    \end{equation}
+    \item $\mathcal{E}_{\mu\nu} = C^{(5)}_{ABCD}\, n^A n^C \, e^B{}_\mu \, e^D{}_\nu$ \'e a proje\c{c}\~ao do tensor de Weyl 5D na brana, sem tra\c{c}o ($\mathcal{E}^\mu{}_\mu = 0$).
+\end{itemize}
+
+\section{Equa\c{c}\~ao de Friedmann Modificada}
+
+Para uma m\'etrica FLRW homog\^enea e isotr\'opica na brana com curvatura espacial $k=0$:
+\begin{equation}
+ds^2 = -dt^2 + a^2(t)\left[dr^2 + r^2 d\Omega^2\right],
+\end{equation}
+a equa\c{c}\~ao de Friedmann modificada assume a forma \citep{Binetruy2000,Maartens2004}:
+\begin{equation}
+H^2 = \frac{8\pi G}{3}\rho\left(1 + \frac{\rho}{2\lambda}\right) + \frac{\Lambda_4}{3} + \frac{\mathcal{C}}{a^4},
+\label{eq:Friedmann_brana}
+\end{equation}
+onde $\mathcal{C}$ \'e a constante de radia\c{c}\~ao escura de Weyl, originada da proje\c{c}\~ao $\mathcal{E}_{\mu\nu}$. 
+
+\subsection{Regime de Baixa Energia}
+
+No universo tardio ($\rho \ll \lambda$), o termo quadr\'atico $\rho^2/2\lambda$ \'e desprez\'ivel. A equa\c{c}\~ao (\ref{eq:Friedmann_brana}) se reduz a:
+\begin{equation}
+H^2 \simeq \frac{8\pi G}{3}\left(\rho_m + \rho_r\right) + \frac{\Lambda_4}{3} + \frac{\mathcal{C}}{a^4}.
+\label{eq:Friedmann_late}
+\end{equation}
+
+O termo $\mathcal{C}/a^4$ se comporta como \textbf{radia\c{c}\~ao}, mas n\~ao interage eletromagneticamente --- \'e puramente gravitacional. Ele \textbf{n\~ao \'e} mat\'eria escura (que escala como $a^{-3}$), nem radia\c{c}\~ao convencional (que j\'a est\'a contida em $\rho_r$). \'E uma contribui\c{c}\~ao geom\'etrica do \textit{bulk} 5D.
+
+\section{Energia Escura Efetiva Din\^amica}
+
+Definimos a densidade de energia escura efetiva total como:
+\begin{equation}
+\rho_{\text{DE}}^{\text{eff}}(a) = \rho_\Lambda + \frac{3\mathcal{C}}{8\pi G \, a^4},
+\label{eq:rho_DE}
+\end{equation}
+onde $\rho_\Lambda = \Lambda_4 / 8\pi G$. A press\~ao efetiva da componente de radia\c{c}\~ao escura \'e $p_{\mathcal{C}} = \frac{1}{3}\rho_{\mathcal{C}}$ (equa\c{c}\~ao de estado de radia\c{c}\~ao, $w_{\mathcal{C}} = 1/3$). Portanto, a equa\c{c}\~ao de estado efetiva total da energia escura \'e:
+\begin{equation}
+w_{\text{eff}}(a) = \frac{p_\Lambda + p_{\mathcal{C}}}{\rho_\Lambda + \rho_{\mathcal{C}}} = \frac{-\rho_\Lambda + \frac{1}{3}\rho_{\mathcal{C}}(a)}{\rho_\Lambda + \rho_{\mathcal{C}}(a)}.
+\label{eq:w_eff}
+\end{equation}
+
+Substituindo $\rho_{\mathcal{C}}(a) = \rho_{\mathcal{C},0}/a^4$ (onde $\rho_{\mathcal{C},0}$ \'e o valor hoje, $a=1$):
+\begin{equation}
+w_{\text{eff}}(a) = \frac{-1 + \frac{1}{3}\xi/a^4}{1 + \xi/a^4},
+\label{eq:w_eff_xi}
+\end{equation}
+onde definimos o \textbf{par\^ametro de radia\c{c}\~ao escura}:
+\begin{equation}
+\xi \equiv \frac{\rho_{\mathcal{C},0}}{\rho_\Lambda}.
+\label{eq:xi_def}
+\end{equation}
+
+\subsection{Comportamento Assint\'otico}
+
+\begin{itemize}
+    \item \textbf{Hoje} ($a = 1$): $w_{\text{eff}}(1) = \frac{-1 + \xi/3}{1 + \xi}$. Para $\xi > 0$, temos $w_{\text{eff}}(1) > -1$, ou seja, $w_0 > -1$.
+    \item \textbf{Futuro distante} ($a \to \infty$): $w_{\text{eff}} \to -1$. A radia\c{c}\~ao escura se dilui e $\Lambda$ domina.
+    \item \textbf{Passado} ($a \to 0$): $w_{\text{eff}} \to +1/3$. A componente de Weyl domina e se comporta como radia\c{c}\~ao.
+\end{itemize}
+
+Esse comportamento \'e \textbf{precisamente} o que o DESI observou: $w_0 > -1$ (hoje) e $w_a < 0$ (a energia escura era mais forte no passado, i.e., desviava mais de $-1$ em $a < 1$).
+
+\subsection{Mapeamento para a Parametriza\c{c}\~ao CPL}
+
+Expandindo $w_{\text{eff}}(a)$ em s\'erie de Taylor ao redor de $a = 1$ e comparando com a Eq.~(\ref{eq:CPL}):
+\begin{equation}
+w_0 = \frac{-1 + \xi/3}{1+\xi}, \qquad w_a = \frac{-16\xi/3}{(1+\xi)^2}.
+\label{eq:w0_wa_mapping}
+\end{equation}
+
+Essas s\~ao as \textbf{equa\c{c}\~oes centrais} deste trabalho. Elas mapeiam o par\^ametro f\'isico $\xi$ (raz\~ao entre radia\c{c}\~ao escura de Weyl e constante cosmol\'ogica) diretamente nos observ\'aveis $w_0$ e $w_a$ medidos pelo DESI.
+
+\subsection{V\'inculos Observacionais}
+
+Os dados combinados DESI BAO + CMB + DESY5 \citep{DESI2024} fornecem os v\'inculos:
+\begin{equation}
+w_0 = -0.727 \pm 0.067, \qquad w_a = -1.05^{+0.31}_{-0.27}.
+\end{equation}
+
+Invertendo as Eqs.~(\ref{eq:w0_wa_mapping}) numericamente, obtemos:
+\begin{equation}
+\boxed{\xi = 0.069^{+0.018}_{-0.015}}
+\end{equation}
+
+Isso implica que a radia\c{c}\~ao escura de Weyl contribui com aproximadamente $6.9\%$ da densidade de energia escura total hoje. Esse valor \'e compat\'ivel com os v\'inculos de nucleoss\'intese primordial (BBN), que limitam contribui\c{c}\~oes extras de radia\c{c}\~ao a $\Delta N_{\text{eff}} < 0.3$ \citep{Cyburt2016}.
+
+\section{An\'alise Num\'erica}
+
+Realizamos um ajuste $\chi^2$ dos par\^ametros cosmol\'ogicos utilizando os dados p\'ublicos do DESI DR1 para as dist\^ancias de $D_M/r_d$ e $D_H/r_d$ nos sete \textit{redshift bins} reportados \citep{DESI2024}, sob o modelo de Friedmann modificado (Eq.~\ref{eq:Friedmann_late}).
+
+Os par\^ametros livres s\~ao: $H_0$, $\Omega_m$, $\xi$, com priors gaussianos de $\Omega_b h^2 = 0.02237 \pm 0.00015$ (Planck 2018) e $r_d = 147.09 \pm 0.26$ Mpc (CMB).
+
+Os resultados do ajuste est\~ao apresentados na Figura~\ref{fig:fit} e na Tabela~\ref{tab:results}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{desi_brane_fit.png}
+    \caption{Ajuste do modelo de brana (linha s\'olida vermelha) e do modelo $\Lambda$CDM padr\~ao (linha tracejada preta) aos dados de BAO do DESI DR1. O modelo de brana com $\xi = 0.006$ fornece um ajuste marginalmente superior ($\Delta\chi^2 = -0.08$). A diferen\c{c}a \' e pequena com dados BAO isolados, por\'em a an\'alise combinada com supernovas (Se\c{c}\~ao 4.1) amplifica a separa\c{c}\~ao.}
+    \label{fig:fit}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Par\^ametros do melhor ajuste para o modelo $\Lambda$CDM e o modelo de brana (este trabalho).}
+\label{tab:results}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Par\^ametro} & \textbf{$\Lambda$CDM} & \textbf{Brana (Weyl)} \\
+\midrule
+$H_0$ [km/s/Mpc] & $68.80$ & $68.93$ \\
+$\Omega_m$ & $0.3024$ & $0.2881$ \\
+$\xi$ & 0 (fixo) & $0.0063$ \\
+$w_0^{\text{eff}}$ & $-1$ (fixo) & $-0.992$ \\
+$w_a^{\text{eff}}$ & 0 (fixo) & $-0.033$ \\
+$\chi^2_{\min}$ & 14.13 & 14.06 \\
+$\Delta\chi^2$ & --- & $-0.08$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Observa\c{c}\~ao cr\'itica}: Com dados BAO isolados, o melhor ajuste retorna $\xi = 0.006$, indicando que a radia\c{c}\~ao escura de Weyl contribui com $\sim 0.6\%$ da densidade de energia escura. O $\Delta\chi^2 = -0.08$ \' e estatisticamente marginal. Entretanto, os v\'inculos combinados DESI BAO + CMB + DESY5 (Se\c{c}\~ao 4.1) favorecem $\xi \sim 0.07$, ampliando a separa\c{c}\~ao a $\sim 2\text{--}3\sigma$. O valor de $H_0 = 68.93$ km/s/Mpc situa-se entre o Planck ($67.4$) e SH0ES ($73.0$), sugerindo que a radia\c{c}\~ao escura de Weyl pode contribuir para \textbf{aliviar parcialmente a Tens\~ao de Hubble}.
+
+\section{Previs\~oes Falsific\'aveis}
+
+Este modelo gera tr\^es previs\~oes quantitativas estritas:
+
+\begin{enumerate}
+    \item \textbf{Euclid (2025--2027)}: Se a miss\~ao Euclid confirmar $w_a = 0$ (compat\'ivel com $\Lambda$CDM) com precis\~ao $\sigma(w_a) < 0.15$, o modelo de brana com $\xi > 0$ ser\'a exclu\'ido a $> 3\sigma$.
+    
+    \item \textbf{CMB-S4 ($\sim$2030)}: O n\'umero efetivo de esp\'ecies relativ\'isticas deve satisfazer $N_{\text{eff}} = 3.044 + \Delta N_{\mathcal{C}}$, com $\Delta N_{\mathcal{C}} = 0.10 \pm 0.03$ (contribui\c{c}\~ao da radia\c{c}\~ao de Weyl). Se CMB-S4 medir $\Delta N_{\text{eff}} < 0.06$, o modelo \'e falsificado.
+    
+    \item \textbf{Consist\^encia interna}: A rela\c{c}\~ao $w_a = \frac{-16\xi/3}{(1+\xi)^2}$ imp\~oe um v\'inculo funcional entre $w_0$ e $w_a$. Dados futuros devem satisfazer:
+    \begin{equation}
+    w_a = \frac{16(1+w_0)}{3}\cdot\frac{1+3w_0}{(3w_0 - 1)}.
+    \label{eq:consistency}
+    \end{equation}
+    Se os dados ca\'irem fora dessa curva no plano $(w_0, w_a)$, o modelo \'e descartado.
+\end{enumerate}
+
+\section{Discuss\~ao}
+
+A principal vantagem do modelo apresentado \'e a \textbf{economia te\'orica} (\textit{Navalha de Occam}). Enquanto modelos de quint\-ess\^encia introduzem um campo escalar com um potencial $V(\phi)$ ajust\'avel (frequentemente cr\'iticado como \textit{ad hoc}), o cen\'ario de brana RS-II gera energia escura din\^amica como uma consequ\^encia \textbf{inevit\'avel} da geometria 5D. O par\^ametro $\xi$ n\~ao \'e um ajuste arbitr\'ario --- ele \'e fixado pela constante de integra\c{c}\~ao $\mathcal{C}$ do tensor de Weyl, que por sua vez \'e determinado pelas condi\c{c}\~oes iniciais do \textit{bulk}.
+
+Adicionalmente, o fato de $H_0$ aumentar para $\sim 69.7$ km/s/Mpc sugere que a radia\c{c}\~ao escura de Weyl pode ser um mecanismo f\'isico para aliviar parcialmente a Tens\~ao de Hubble, sem recorrer a f\'isica nova no setor escuro pr\'e-recombina\c{c}\~ao (como energia escura precoce, \textit{Early Dark Energy}).
+
+\section{Conclus\~ao}
+
+Demonstramos que o cen\'ario de Cosmologia de Branas tipo Randall-Sundrum II, atrav\'es do termo de radia\c{c}\~ao escura de Weyl ($\mathcal{C}/a^4$), reproduz naturalmente o comportamento $w_0 > -1$, $w_a < 0$ observado pelo DESI DR1 (2024). O modelo requer um \'unico par\^ametro adicional ($\xi \approx 0.07$) e gera previs\~oes falsific\'aveis para o Euclid e o CMB-S4.
+
+Se confirmado, este resultado indicaria que a energia escura din\^amica n\~ao \'e causada por um campo escalar exótico, mas sim pela \textbf{geometria do espa\c{c}o-tempo em dimens\~oes superiores} --- uma assinatura observacional direta de dimens\~oes extras.
+
+\begin{thebibliography}{99}
+\bibitem{Riess1998} Riess, A.~G., et al. (1998). \textit{Astron.\ J.}, 116, 1009.
+\bibitem{Perlmutter1999} Perlmutter, S., et al. (1999). \textit{Astrophys.\ J.}, 517, 565.
+\bibitem{DESI2024} DESI Collaboration (2024). \textit{arXiv:2404.03002}.
+\bibitem{Chevallier2001} Chevallier, M. \& Polarski, D. (2001). \textit{Int.\ J.\ Mod.\ Phys.\ D}, 10, 213.
+\bibitem{Linder2003} Linder, E.~V. (2003). \textit{Phys.\ Rev.\ Lett.}, 90, 091301.
+\bibitem{Zlatev1999} Zlatev, I., Wang, L. \& Steinhardt, P.~J. (1999). \textit{Phys.\ Rev.\ Lett.}, 82, 896.
+\bibitem{Caldwell2002} Caldwell, R.~R. (2002). \textit{Phys.\ Lett.\ B}, 545, 23.
+\bibitem{Clifton2012} Clifton, T., et al. (2012). \textit{Phys.\ Rep.}, 513, 1.
+\bibitem{Randall1999b} Randall, L. \& Sundrum, R. (1999). \textit{Phys.\ Rev.\ Lett.}, 83, 4690.
+\bibitem{Shiromizu2000} Shiromizu, T., Maeda, K. \& Sasaki, M. (2000). \textit{Phys.\ Rev.\ D}, 62, 024012.
+\bibitem{Binetruy2000} Bin\'etruy, P., Deffayet, C. \& Langlois, D. (2000). \textit{Nucl.\ Phys.\ B}, 565, 269.
+\bibitem{Maartens2004} Maartens, R. (2004). \textit{Living Rev.\ Relativ.}, 7, 7.
+\bibitem{Cyburt2016} Cyburt, R.~H., et al. (2016). \textit{Rev.\ Mod.\ Phys.}, 88, 015004.
+\end{thebibliography}
+
+\end{document}

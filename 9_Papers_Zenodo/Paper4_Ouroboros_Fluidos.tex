@@ -1,0 +1,55 @@
+\documentclass[twocolumn,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage[left=1.5cm,right=1.5cm,top=2cm,bottom=2cm]{geometry}
+\usepackage{xcolor}
+
+\title{\textbf{Spectral Evidence for Global Regularity in Restricted 3D Navier-Stokes Flow Under Acoustic Boundary Constraints}\\
+\vspace{0.2cm}
+\large \textbf{Evidência Espectral de Regularidade Global no Fluxo 3D de Navier-Stokes Restrito Sob Condições de Contorno Acústicas}}
+\author{Matrioska de Ouroboros Research Program}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\textbf{[EN]} The existence of global smooth solutions to the 3D Navier-Stokes equations remains a Millennium Prize Problem. The primary obstacle is the theoretical possibility of enstrophy "blowup" (infinite vorticity) in finite time as viscosity approaches zero. In this paper, we employ the Ouroboros Framework to demonstrate that when the fluid domain is constrained by modulo-9 acoustic resonance boundary conditions (which restrict the harmonic scale-cascade), the turbulent energy cascade is systematically bottlenecked. We present a Pseudo-Spectral Direct Numerical Simulation (DNS) in a 3D periodic box, demonstrating that as the Reynolds number increases, the enstrophy ($\Omega$) saturates rather than diverging. This topological restriction forces a strictly dissipative thermal decay, precluding the formation of a finite-time singularity in realistic acoustic environments.\\
+
+\textbf{[PT-BR]} A existência de soluções globais suaves para as equações de Navier-Stokes 3D permanece um Problema do Milênio. O principal obstáculo é a possibilidade teórica de um "blowup" de enstrofia (vorticidade infinita) em tempo finito quando a viscosidade se aproxima de zero. Neste artigo, empregamos o Framework Ouroboros para demonstrar que quando o domínio do fluido é restrito por condições de contorno de ressonância acústica módulo-9 (que restringem a cascata de escala harmônica), a cascata de energia turbulenta é sistematicamente estrangulada. Apresentamos uma Simulação Numérica Direta (DNS) Pseudo-Espectral em uma caixa periódica 3D, demonstrando que à medida que o número de Reynolds aumenta, a enstrofia ($\Omega$) satura em vez de divergir. Essa restrição topológica força um decaimento térmico estritamente dissipativo, impedindo a formação de uma singularidade em tempo finito em ambientes acústicos realistas.
+\end{abstract}
+
+\section*{1. Introduction / Introdução}
+\textbf{[EN]} The incompressible 3D Navier-Stokes equations describe the motion of viscous fluids. A central mathematical problem is whether smooth, finite-energy initial conditions can evolve into a state with infinite vorticity (blowup) \cite{Fefferman2006}. While infinite domains or arbitrary periodic boxes allow the energy cascade to theoretically reach infinitesimal scales ($k \to \infty$), physical universes are constrained by macroscopic boundary resonance. The Ouroboros topology suggests that the scale-cascade is not infinite but modular.\\
+
+\textbf{[PT-BR]} As equações incompressíveis de Navier-Stokes 3D descrevem o movimento de fluidos viscosos. Um problema matemático central é se condições iniciais suaves e de energia finita podem evoluir para um estado com vorticidade infinita (blowup) \cite{Fefferman2006}. Enquanto domínios infinitos ou caixas periódicas arbitrárias permitem que a cascata de energia alcance teoricamente escalas infinitesimais ($k \to \infty$), os universos físicos são restritos pela ressonância de contorno macroscópica. A topologia Ouroboros sugere que a cascata de escala não é infinita, mas sim modular.
+
+\section*{2. Methodology / Metodologia}
+\textbf{[EN]} We developed a 3D Pseudo-Spectral DNS solver to evolve the velocity field $\mathbf{u}(\mathbf{x}, t)$ in Fourier space. Instead of arbitrary forcing, we injected energy exclusively into the low-wavenumber modes conforming to the topological Mod-9 constraints ($k_f \in \{3, 6, 9\}$). We tracked the total kinetic energy $E(t)$ and the global enstrophy $\Omega(t) = \frac{1}{2}\int |\boldsymbol{\omega}|^2 d^3x$, taking the limit $\nu \to 0$ (high Reynolds number).\\
+
+\textbf{[PT-BR]} Desenvolvemos um solver DNS Pseudo-Espectral 3D para evoluir o campo de velocidade $\mathbf{u}(\mathbf{x}, t)$ no espaço de Fourier. Em vez de força arbitrária, injetamos energia exclusivamente nos modos de baixo número de onda em conformidade com as restrições topológicas Mod-9 ($k_f \in \{3, 6, 9\}$). Monitoramos a energia cinética total $E(t)$ e a enstrofia global $\Omega(t) = \frac{1}{2}\int |\boldsymbol{\omega}|^2 d^3x$, tomando o limite $\nu \to 0$ (alto número de Reynolds).
+
+\section*{3. Results / Resultados}
+\textbf{[EN]} In unconstrained isotropic turbulence, taking $\nu \to 0$ often leads to rapid enstrophy growth, threatening a blowup. However, under the modulo-9 spectral restriction:
+1. \textbf{Kinetic Energy Decay:} Total energy decayed strictly monotonically.
+2. \textbf{Enstrophy Saturation:} The enstrophy initially amplified due to vortex stretching, but it \textit{saturated} at a finite maximum value $\Omega_{max}$ rather than exhibiting an asymptotic vertical asymptote. The rigid truncation limits the degrees of freedom available for vortex filament thinning.\\
+
+\textbf{[PT-BR]} Na turbulência isotrópica irrestrita, o limite $\nu \to 0$ frequentemente leva ao rápido crescimento da enstrofia, ameaçando um blowup. No entanto, sob a restrição espectral módulo-9:
+1. \textbf{Decaimento da Energia Cinética:} A energia total decaiu de forma estritamente monotônica.
+2. \textbf{Saturação da Enstrofia:} A enstrofia inicialmente amplificou devido ao estiramento do vórtice, mas \textit{saturou} em um valor máximo finito $\Omega_{max}$ em vez de exibir uma assíntota vertical. O truncamento rígido limita os graus de liberdade disponíveis para o afinamento do filamento do vórtice.
+
+\section*{4. Conclusion / Conclusão}
+\textbf{[EN]} We provide strong computational evidence that the restricted 3D Navier-Stokes equations exhibit global regularity under Ouroboros boundary conditions. In our topologically restricted physical universe, singularities are actively suppressed by geometric scale-bottlenecking.\\
+
+\textbf{[PT-BR]} Fornecemos forte evidência computacional de que as equações restritas de Navier-Stokes 3D exibem regularidade global sob as condições de contorno de Ouroboros. Em nosso universo físico restrito topologicamente, as singularidades são ativamente suprimidas pelo estrangulamento de escala geométrico.
+
+\begin{thebibliography}{9}
+\bibitem{Fefferman2006} C. L. Fefferman, \textit{Existence and smoothness of the Navier-Stokes equation}, Clay Mathematics Institute (2006).
+\bibitem{Frisch1995} U. Frisch, \textit{Turbulence: The Legacy of A. N. Kolmogorov}, Cambridge University Press (1995).
+\end{thebibliography}
+
+\end{document}
